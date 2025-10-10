@@ -1,0 +1,8 @@
+print("Calculadora de suma de dígitos")
+num = int(input("Ingresa un número entero positivo: "))
+
+if num < 0:
+	print("El número debe ser positivo.")
+else:
+	suma = sum(int(d) for d in str(num))
+	print(f"La suma de los dígitos es: {suma}")
